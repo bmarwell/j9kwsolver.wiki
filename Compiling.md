@@ -1,3 +1,3 @@
-h2. Compiling
+## Compiling
 `mvn package`
 
